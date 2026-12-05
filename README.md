@@ -10,6 +10,22 @@ Batch-process a folder of AI-generated images from the command line. Resize, add
 
 Animated files are flattened to the first frame. JPEG has no transparency, so translucent pixels are composited onto a background (white by default) when you convert to JPEG.
 
+### Demo
+
+The first picture is the input. The other two were written by `ai-image-batch`.
+
+![Before: an 800×500 sample](docs/before.jpg)
+
+*Before. 800×500 sample.*
+
+![After resize to 400×250](docs/after-resize.jpg)
+
+*After resize. `--max-width 400 --max-height 400` keeps the aspect ratio and writes 400×250.*
+
+![Sample with a logo and the text © TAO FENG](docs/after-watermark.jpg)
+
+*Watermark. The CLI drew `© TAO FENG` at the bottom right, then a logo at the bottom left.*
+
 ### Install
 
 Requires Python 3.9 or newer.
@@ -105,6 +121,22 @@ Source: <https://github.com/wutiao5555/ai-image-batch>
 `ai-image-batch` 用于批量处理 AI 生成的图片。它读取一个文件夹中的图像（PNG、JPEG、WEBP，以及 BMP、TIFF、GIF 等常见格式），在同一次运行中完成缩放、加水印和格式转换，并把结果写到另一个文件夹。
 
 动图只会保留第一帧。JPEG 不支持透明通道，转成 JPEG 时会把半透明像素合成到背景上（默认白色）。
+
+### 示例
+
+第一张是输入图片，后两张由 `ai-image-batch` 写出。
+
+![处理前：800×500 的示例图](docs/before.jpg)
+
+*处理前。800×500 示例图。*
+
+![缩小后：400×250](docs/after-resize.jpg)
+
+*缩小后。`--max-width 400 --max-height 400` 保持比例，输出 400×250。*
+
+![带标志和文字「© TAO FENG」的示例图](docs/after-watermark.jpg)
+
+*水印。命令行在右下角写上 `© TAO FENG`，再在左下角贴上标志。*
 
 ### 安装
 
